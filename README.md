@@ -1,4 +1,4 @@
-# Hi there, I'm Jacob1
+# Hi there, I'm Jacob!
 
 🎓 I'm a senior Information Systems student at Utah State University.  
 💡 I love working on Data warehouses.  
